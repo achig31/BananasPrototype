@@ -1,0 +1,117 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02b071cbb4ec24c42b3d765d2e0aea21, type: 3}
+  m_Name: TestSong
+  m_EditorClassIdentifier: Assembly-CSharp::SongChart
+  song: {fileID: 8300000, guid: 009dcca40f7965f43aaa73e9fab25008, type: 3}
+  notes:
+  - time: 0.125
+    lane: 1
+  - time: 0.375
+    lane: 1
+  - time: 1.125
+    lane: 2
+  - time: 1.375
+    lane: 2
+  - time: 2.125
+    lane: 3
+  - time: 2.375
+    lane: 3
+  - time: 3.125
+    lane: 3
+  - time: 3.375
+    lane: 0
+  - time: 3.625
+    lane: 0
+  - time: 3.875
+    lane: 0
+  - time: 4.125
+    lane: 0
+  - time: 4.375
+    lane: 0
+  - time: 5.125
+    lane: 2
+  - time: 5.375
+    lane: 2
+  - time: 6.125
+    lane: 2
+  - time: 6.375
+    lane: 3
+  - time: 7.125
+    lane: 1
+  - time: 7.375
+    lane: 0
+  - time: 7.625
+    lane: 1
+  - time: 7.875
+    lane: 0
+  - time: 8.125
+    lane: 1
+  - time: 8.375
+    lane: 0
+  - time: 9.125
+    lane: 3
+  - time: 9.375
+    lane: 3
+  - time: 10.125
+    lane: 1
+  - time: 10.375
+    lane: 1
+  - time: 11.125
+    lane: 2
+  - time: 11.375
+    lane: 2
+  - time: 11.625
+    lane: 2
+  - time: 11.875
+    lane: 2
+  - time: 12.125
+    lane: 2
+  - time: 12.375
+    lane: 0
+  - time: 13.125
+    lane: 0
+  - time: 13.375
+    lane: 0
+  - time: 14.125
+    lane: 1
+  - time: 14.375
+    lane: 0
+  - time: 15.125
+    lane: 2
+  - time: 15.375
+    lane: 3
+  - time: 15.625
+    lane: 2
+  - time: 15.875
+    lane: 3
+  - time: 16.125
+    lane: 2
+  - time: 16.375
+    lane: 3
+  - time: 17.125
+    lane: 1
+  - time: 17.375
+    lane: 1
+  - time: 18.125
+    lane: 0
+  - time: 18.375
+    lane: 0
+  - time: 19.125
+    lane: 0
+  - time: 19.375
+    lane: 1
+  - time: 19.625
+    lane: 2
+  - time: 19.875
+    lane: 3
+  midiFile: {fileID: 4900000, guid: fa07fb334f99cb04784787ed5053f67c, type: 3}

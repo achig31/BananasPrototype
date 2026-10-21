@@ -5,9 +5,14 @@ public class HitJudge : MonoBehaviour
 {
     [SerializeField] private Conductor conductor;
     [SerializeField] private InputReader inputReader;
-    [SerializeField] private float hitWindow = 0.15f;   // seconds before/after the beat that still counts
 
-    public event Action<string> Judged;   // "Hit", "Missed", or "Wrong"
+    [SerializeField] private float perfectWindow = 0.05f;
+    [SerializeField] private float hitWindow = 0.15f;
+
+    public event Action<string, int> Judged;
+    public event Action<int> ScoreChanged;
+
+    public int Score { get; private set; }
 
     private void OnEnable()
     {
@@ -23,42 +28,51 @@ public class HitJudge : MonoBehaviour
     {
         if (!conductor.IsPlaying) return;
 
-        Banana target = FindBananaInWindow(conductor.SongTime);
+        Banana target = FindBananaInWindow(lane, conductor.SongTime);
 
         if (target == null)
         {
-            Judged?.Invoke("Missed");   // pressed too early, too late, or with nothing there
             return;
         }
 
+        float difference = conductor.SongTime - target.HitTime;
+
         target.Judged = true;
 
-        if (target.Lane == lane)
+        if (Mathf.Abs(difference) <= perfectWindow)
         {
-            Judged?.Invoke("Hit");
-            Destroy(target.gameObject);
+            AddScore(100);
+            Judged?.Invoke("PERFECT!", target.Lane);
+        }
+        else if (difference < 0f)
+        {
+            AddScore(75);
+            Judged?.Invoke("Early!", target.Lane);
         }
         else
         {
-            Judged?.Invoke("Wrong");    // banana keeps flying past, already scored
+            AddScore(50);
+            Judged?.Invoke("Late!", target.Lane);
         }
+
+        Destroy(target.gameObject);
     }
 
     private void Update()
     {
-        // bananas that slipped past the window with no key press
         foreach (Banana banana in Banana.Active)
         {
             if (!banana.Judged && conductor.SongTime > banana.HitTime + hitWindow)
             {
                 banana.Judged = true;
-                Judged?.Invoke("Missed");
+
+                AddScore(0);
+                Judged?.Invoke("Missed!", banana.Lane);
             }
         }
     }
 
-    // The unscored banana closest to the beat, if it is inside the window
-    private Banana FindBananaInWindow(float now)
+    private Banana FindBananaInWindow(int lane, float now)
     {
         Banana best = null;
         float bestDistance = hitWindow;
@@ -66,14 +80,23 @@ public class HitJudge : MonoBehaviour
         foreach (Banana banana in Banana.Active)
         {
             if (banana.Judged) continue;
+            if (banana.Lane != lane) continue;
 
             float distance = Mathf.Abs(banana.HitTime - now);
+
             if (distance <= bestDistance)
             {
                 best = banana;
                 bestDistance = distance;
             }
         }
+
         return best;
+    }
+
+    private void AddScore(int points)
+    {
+        Score += points;
+        ScoreChanged?.Invoke(Score);
     }
 }

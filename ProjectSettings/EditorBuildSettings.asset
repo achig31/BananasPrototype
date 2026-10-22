@@ -5,8 +5,23 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/TitleScreen.unity
+    guid: c661893f4b16a4447ba762c1ca97c762
+  - enabled: 1
+    path: Assets/Scenes/CutScene.unity
+    guid: 5ace8ee8eab60e34e91e282ee338daa8
+  - enabled: 1
+    path: Assets/Scenes/Tutorial.unity
+    guid: 7c8699ff4df4afe459bdf844361b215c
+  - enabled: 1
+    path: Assets/Scenes/GameScene.unity
+    guid: db6a6d3fd314ce343aff4b1f779fff46
+  - enabled: 1
+    path: Assets/Scenes/ScoreScreen.unity
+    guid: c2bae537b0050bf4aaea3871faf32a47
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

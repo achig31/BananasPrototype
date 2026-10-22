@@ -34,7 +34,7 @@ public class JudgementDisplay : MonoBehaviour
         {
             style = new GUIStyle(GUI.skin.label)
             {
-                fontSize = 48,
+                fontSize = 35,
                 fontStyle = FontStyle.Bold,
                 alignment = TextAnchor.MiddleCenter
             };

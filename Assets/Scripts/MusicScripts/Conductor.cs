@@ -18,7 +18,7 @@ public class Conductor : MonoBehaviour
     private bool finished;
 
     public SongChart Chart => chart;
-    public float SongTime { get; private set; }   // seconds; negative during the count-in
+    public float SongTime { get; private set; }  
     public bool IsPlaying { get; private set; }
 
    public float SongLength
@@ -62,7 +62,6 @@ public class Conductor : MonoBehaviour
     {
         if (!IsPlaying) return;
 
-        // dspTime updates in chunks; fill the gaps with real time so motion is smooth
         double dsp = AudioSettings.dspTime;
         if (dsp != lastDspTime)
         {

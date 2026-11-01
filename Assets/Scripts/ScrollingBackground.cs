@@ -2,9 +2,9 @@ using UnityEngine;
 
 public class ScrollingBackground : MonoBehaviour
 {
-    [SerializeField] private float baseSpeed = 3f;                        // keep identical on every layer
-    [SerializeField, Range(0f, 1.5f)] private float parallaxFactor = 1f;  // fraction of baseSpeed
-    [SerializeField] private float tileWidth = 20f;                       // world width of ONE tile
+    [SerializeField] private float baseSpeed = 3f;                        
+    [SerializeField, Range(0f, 1.5f)] private float parallaxFactor = 1f;  
+    [SerializeField] private float tileWidth = 20f;                       
 
     private void Update()
     {
@@ -23,7 +23,6 @@ public class ScrollingBackground : MonoBehaviour
     }
 
     // Right-click the component header > "Auto Setup From Children".
-    // Reads the first tile's real width and spaces all tiles exactly that far apart.
     [ContextMenu("Auto Setup From Children")]
     private void AutoSetup()
     {

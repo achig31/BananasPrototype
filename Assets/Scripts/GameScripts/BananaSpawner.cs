@@ -22,7 +22,7 @@ public class BananaSpawner : MonoBehaviour
         {
             ChartNote note = chart.notes[nextNoteIndex];
 
-            if (conductor.SongTime < note.time - travelTime) break;   // not yet
+            if (conductor.SongTime < note.time - travelTime) break;  
 
             SpawnBanana(note.lane, note.time);
             nextNoteIndex++;

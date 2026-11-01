@@ -67,6 +67,6 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "ChefBananasGame.slnx",
+    "dotnet.defaultSolution": "BananasPrototype.slnx",
     "dotnet.enableWorkspaceBasedDevelopment": false
 }

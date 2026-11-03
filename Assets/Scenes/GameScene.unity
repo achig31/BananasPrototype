@@ -129,6 +129,7 @@ GameObject:
   m_Component:
   - component: {fileID: 47441034}
   - component: {fileID: 47441033}
+  - component: {fileID: 47441035}
   m_Layer: 0
   m_Name: GameOverController
   m_TagString: Untagged
@@ -150,6 +151,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GameOverController
   conductor: {fileID: 578747570}
   judge: {fileID: 1406311256}
+  bananaRank: {fileID: 47441035}
   transition: {fileID: 944161963}
 --- !u!4 &47441034
 Transform:
@@ -166,6 +168,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &47441035
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 47441032}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26a0b3159086562448b16c27958648f4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BananaRank
+  goldenMinHitRate: 0.9
+  goldenMinPerfectRate: 0.5
+  ripeMinHitRate: 0.85
+  logResult: 1
 --- !u!1 &104698500
 GameObject:
   m_ObjectHideFlags: 0

@@ -14,6 +14,16 @@ public class HitJudge : MonoBehaviour
 
     public int Score { get; private set; }
 
+    // Running tallies of each judgement, readable by other scripts
+    public int PerfectCount { get; private set; }
+    public int EarlyCount { get; private set; }
+    public int LateCount { get; private set; }
+    public int MissedCount { get; private set; }
+
+    // Convenience values derived from the tallies and the chart
+    public int HitCount => PerfectCount + EarlyCount + LateCount;
+    public int TotalNotes => conductor.Chart.notes.Count;
+
     private void OnEnable()
     {
         inputReader.LanePressed += OnLanePressed;
@@ -24,7 +34,7 @@ public class HitJudge : MonoBehaviour
         inputReader.LanePressed -= OnLanePressed;
     }
 
-    private void OnLanePressed(int lane)
+ private void OnLanePressed(int lane)
     {
         if (!conductor.IsPlaying) return;
 
@@ -41,22 +51,26 @@ public class HitJudge : MonoBehaviour
 
         if (Mathf.Abs(difference) <= perfectWindow)
         {
+            PerfectCount++;  
             AddScore(100);
             Judged?.Invoke("PERFECT!", target.Lane);
         }
         else if (difference < 0f)
         {
+            EarlyCount++;    
             AddScore(75);
             Judged?.Invoke("Early!", target.Lane);
         }
         else
         {
+            LateCount++;   
             AddScore(50);
             Judged?.Invoke("Late!", target.Lane);
         }
 
         Destroy(target.gameObject);
     }
+
 
     private void Update()
     {
@@ -66,6 +80,7 @@ public class HitJudge : MonoBehaviour
             {
                 banana.Judged = true;
 
+                MissedCount++; 
                 AddScore(0);
                 Judged?.Invoke("Missed!", banana.Lane);
             }

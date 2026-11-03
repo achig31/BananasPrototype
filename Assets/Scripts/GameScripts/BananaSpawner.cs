@@ -5,9 +5,10 @@ public class BananaSpawner : MonoBehaviour
     [SerializeField] private Conductor conductor;
     [SerializeField] private Banana bananaPrefab;
     [SerializeField] private Transform hitPoint;
-    [SerializeField] private float spawnX = 10f;       // just off the right edge of the screen
+    [SerializeField] private Transform spawnPoint;        
     [SerializeField] private float travelTime = 2f;    // seconds a banana is in flight
     [SerializeField] private float arcHeight = 3f;     // how high the arc bumps up
+    [SerializeField] private float maxRotation = 15f;
 
     private int nextNoteIndex = 0;
 
@@ -32,9 +33,11 @@ public class BananaSpawner : MonoBehaviour
     private void SpawnBanana(int lane, float hitTime)
     {
         Vector3 hitPos = hitPoint.position;
-        Vector3 startPos = new Vector3(spawnX, hitPos.y, 0f);
+        Vector3 startPos = spawnPoint.position;
+        startPos.z = 0f;
 
-        Banana banana = Instantiate(bananaPrefab, startPos, bananaPrefab.transform.rotation);
+        Quaternion rotation = bananaPrefab.transform.rotation * Quaternion.Euler(0f, 0f, Random.Range(-maxRotation, maxRotation));
+        Banana banana = Instantiate(bananaPrefab, startPos, rotation);
         banana.Init(conductor, lane, hitTime, startPos, hitPos, travelTime, arcHeight);
     }
 }

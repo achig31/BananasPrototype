@@ -2,59 +2,35 @@ using UnityEngine;
 
 public class ScrollingBackground : MonoBehaviour
 {
-    [SerializeField] private float baseSpeed = 3f;                        
-    [SerializeField, Range(0f, 1.5f)] private float parallaxFactor = 1f;  
-    [SerializeField] private float tileWidth = 20f;                       
+    [SerializeField] private float baseSpeed = 3f;
+    [SerializeField, Range(0f, 1.5f)] private float parallaxFactor = 1f;
+
+    private Vector3 startPosition;
+    private float spriteWidth;
+    private float scrolled;
+
+    private void Start()
+    {
+        startPosition = transform.position;
+
+        SpriteRenderer sr = GetComponent<SpriteRenderer>();
+        spriteWidth = sr.bounds.size.x;
+
+        // Second copy placed directly after the first one
+        GameObject copy = new GameObject(name + "_Copy");
+        SpriteRenderer copySr = copy.AddComponent<SpriteRenderer>();
+        copySr.sprite = sr.sprite;
+        copySr.sharedMaterial = sr.sharedMaterial;
+        copySr.sortingLayerID = sr.sortingLayerID;
+        copySr.sortingOrder = sr.sortingOrder;
+
+        copy.transform.SetParent(transform, false);
+        copy.transform.localPosition = Vector3.right * (spriteWidth / transform.lossyScale.x);
+    }
 
     private void Update()
     {
-        float move = baseSpeed * parallaxFactor * Time.deltaTime;
-
-        foreach (Transform tile in transform)
-        {
-            tile.localPosition += Vector3.left * move;
-
-            // Fully past the left edge: jump to the end of the line
-            if (tile.localPosition.x <= -tileWidth)
-            {
-                tile.localPosition += Vector3.right * tileWidth * transform.childCount;
-            }
-        }
-    }
-
-    // Right-click the component header > "Auto Setup From Children".
-    [ContextMenu("Auto Setup From Children")]
-    private void AutoSetup()
-    {
-        if (transform.childCount == 0)
-        {
-            Debug.LogError("Add at least one tile child first.", this);
-            return;
-        }
-
-        SpriteRenderer sr = transform.GetChild(0).GetComponent<SpriteRenderer>();
-        if (sr == null || sr.sprite == null)
-        {
-            Debug.LogError("The first child needs a SpriteRenderer with a sprite.", this);
-            return;
-        }
-
-        tileWidth = sr.bounds.size.x;
-
-        for (int i = 0; i < transform.childCount; i++)
-        {
-            Transform tile = transform.GetChild(i);
-            Vector3 p = tile.localPosition;
-            p.x = i * tileWidth;
-            tile.localPosition = p;
-#if UNITY_EDITOR
-            UnityEditor.EditorUtility.SetDirty(tile);
-#endif
-        }
-
-#if UNITY_EDITOR
-        UnityEditor.EditorUtility.SetDirty(this);
-#endif
-        Debug.Log($"{name}: tile width = {tileWidth}", this);
+        scrolled = Mathf.Repeat(scrolled + baseSpeed * parallaxFactor * Time.deltaTime, spriteWidth);
+        transform.position = startPosition + Vector3.left * scrolled;
     }
 }

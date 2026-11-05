@@ -1,19 +1,31 @@
 fileFormatVersion: 2
-guid: a78e04e84f447d243ad3e79fbdaa7021
+guid: 1668ca9d1d368b84bbef63032b9414b7
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7900393228100215478
-    second: FarBG_0
+      213: 3358553311517990196
+    second: Chef_Run_0
   - first:
-      213: 4353437496535336266
-    second: FarBG_1
+      213: 8582693777465275684
+    second: Chef_Run_1
   - first:
-      213: -7024354156429178817
-    second: FarBG_2
+      213: 1330202202420363124
+    second: Chef_Run_2
   - first:
-      213: -3333597572019252585
-    second: FarBG_3
+      213: 7159532526769439018
+    second: Chef_Run_3
+  - first:
+      213: -265989830742360474
+    second: Chef_Run_4
+  - first:
+      213: 2939775374145265816
+    second: Chef_Run_5
+  - first:
+      213: 586431582166341889
+    second: Chef_Run_6
+  - first:
+      213: 5191882337139764216
+    second: Chef_Run_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -55,12 +67,12 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 0
+  spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 64
+  spritePixelsToUnits: 125
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -84,7 +96,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 0
+    textureCompression: 2
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -135,13 +147,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: FarBG_0
+      name: Chef_Run_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 588
-        height: 720
+        x: 73
+        y: 539
+        width: 411
+        height: 473
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -150,20 +162,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a4d5f25973a2c5290800000000000000
-      internalID: -7900393228100215478
+      spriteID: 43ddd34417afb9e20800000000000000
+      internalID: 3358553311517990196
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FarBG_1
+      name: Chef_Run_1
       rect:
         serializedVersion: 2
-        x: 653
-        y: 0
-        width: 541
-        height: 715
+        x: 608
+        y: 529
+        width: 377
+        height: 447
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -172,20 +184,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a45cadc66548a6c30800000000000000
-      internalID: 4353437496535336266
+      spriteID: 425f5cd748adb1770800000000000000
+      internalID: 8582693777465275684
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FarBG_2
+      name: Chef_Run_2
       rect:
         serializedVersion: 2
-        x: 1272
-        y: 594
-        width: 8
-        height: 57
+        x: 1084
+        y: 527
+        width: 339
+        height: 466
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -194,20 +206,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f3800818c1b748e90800000000000000
-      internalID: -7024354156429178817
+      spriteID: 47f35bafad3d57210800000000000000
+      internalID: 1330202202420363124
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FarBG_3
+      name: Chef_Run_3
       rect:
         serializedVersion: 2
-        x: 1274
-        y: 19
-        width: 6
-        height: 41
+        x: 1602
+        y: 529
+        width: 331
+        height: 495
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -216,8 +228,96 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 79210bf9baeacb1d0800000000000000
-      internalID: -3333597572019252585
+      spriteID: a2182f776e4cb5360800000000000000
+      internalID: 7159532526769439018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef_Run_4
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 26
+        width: 347
+        height: 474
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e3cb088a30f4cf0800000000000000
+      internalID: -265989830742360474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef_Run_5
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 17
+        width: 290
+        height: 447
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890ae5f802e2cc820800000000000000
+      internalID: 2939775374145265816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef_Run_6
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 16
+        width: 314
+        height: 465
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109581cba6c632800800000000000000
+      internalID: 586431582166341889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef_Run_7
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 16
+        width: 410
+        height: 496
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb27d45a754d0840800000000000000
+      internalID: 5191882337139764216
       vertices: []
       indices: 
       edges: []
@@ -226,7 +326,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -236,10 +336,14 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      FarBG_0: -7900393228100215478
-      FarBG_1: 4353437496535336266
-      FarBG_2: -7024354156429178817
-      FarBG_3: -3333597572019252585
+      Chef_Run_0: 3358553311517990196
+      Chef_Run_1: 8582693777465275684
+      Chef_Run_2: 1330202202420363124
+      Chef_Run_3: 7159532526769439018
+      Chef_Run_4: -265989830742360474
+      Chef_Run_5: 2939775374145265816
+      Chef_Run_6: 586431582166341889
+      Chef_Run_7: 5191882337139764216
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

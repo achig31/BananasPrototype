@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: e5dff16a19856b54d9cd8a0a4111ea32
+guid: 7b6365fa5daf3154db0ddca46432985f
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3365804891443869641
-    second: ScoreScreen_0
+      213: 3633394871997377927
+    second: ScoreScreen_BG_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -126,7 +126,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ScoreScreen_0
+      name: ScoreScreen_BG_0
       rect:
         serializedVersion: 2
         x: 0
@@ -141,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9c7b8c947bdb5be20800000000000000
-      internalID: 3365804891443869641
+      spriteID: 78d2122b2696c6230800000000000000
+      internalID: 3633394871997377927
       vertices: []
       indices: 
       edges: []
@@ -161,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ScoreScreen_0: 3365804891443869641
+      ScoreScreen_BG_0: 3633394871997377927
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -3,29 +3,29 @@ guid: 94169112a96b76945a4cacce7459cb1a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 372130921719280953
-    second: Chef_Run 1_0
+      213: 3358553311517990196
+    second: Chef_Run_0
   - first:
-      213: 5110830380467968383
-    second: Chef_Run 1_1
+      213: 8582693777465275684
+    second: Chef_Run_1
   - first:
-      213: 5769952321397613889
-    second: Chef_Run 1_2
+      213: 1330202202420363124
+    second: Chef_Run_2
   - first:
-      213: 7807592693709983015
-    second: Chef_Run 1_3
+      213: 7159532526769439018
+    second: Chef_Run_3
   - first:
-      213: 2097039677104244228
-    second: Chef_Run 1_4
+      213: -265989830742360474
+    second: Chef_Run_4
   - first:
-      213: 309327717528544956
-    second: Chef_Run 1_5
+      213: 2939775374145265816
+    second: Chef_Run_5
   - first:
-      213: 7424927010408556398
-    second: Chef_Run 1_6
+      213: 586431582166341889
+    second: Chef_Run_6
   - first:
-      213: 7437186392172227043
-    second: Chef_Run 1_7
+      213: 5191882337139764216
+    second: Chef_Run_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -147,7 +147,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Chef_Run 1_0
+      name: Chef_Run_0
       rect:
         serializedVersion: 2
         x: 73
@@ -162,14 +162,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 93534070a131a2500800000000000000
-      internalID: 372130921719280953
+      spriteID: 43ddd34417afb9e20800000000000000
+      internalID: 3358553311517990196
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Chef_Run 1_1
+      name: Chef_Run_1
       rect:
         serializedVersion: 2
         x: 608
@@ -184,14 +184,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f79511717215de640800000000000000
-      internalID: 5110830380467968383
+      spriteID: 425f5cd748adb1770800000000000000
+      internalID: 8582693777465275684
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Chef_Run 1_2
+      name: Chef_Run_2
       rect:
         serializedVersion: 2
         x: 1084
@@ -206,14 +206,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 14568d7d01df21050800000000000000
-      internalID: 5769952321397613889
+      spriteID: 47f35bafad3d57210800000000000000
+      internalID: 1330202202420363124
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Chef_Run 1_3
+      name: Chef_Run_3
       rect:
         serializedVersion: 2
         x: 1602
@@ -228,14 +228,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 72dc48340342a5c60800000000000000
-      internalID: 7807592693709983015
+      spriteID: a2182f776e4cb5360800000000000000
+      internalID: 7159532526769439018
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Chef_Run 1_4
+      name: Chef_Run_4
       rect:
         serializedVersion: 2
         x: 89
@@ -250,14 +250,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 406c2b9c97e2a1d10800000000000000
-      internalID: 2097039677104244228
+      spriteID: 66e3cb088a30f4cf0800000000000000
+      internalID: -265989830742360474
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Chef_Run 1_5
+      name: Chef_Run_5
       rect:
         serializedVersion: 2
         x: 629
@@ -272,14 +272,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cb6a8729be3fa4400800000000000000
-      internalID: 309327717528544956
+      spriteID: 890ae5f802e2cc820800000000000000
+      internalID: 2939775374145265816
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Chef_Run 1_6
+      name: Chef_Run_6
       rect:
         serializedVersion: 2
         x: 1171
@@ -294,14 +294,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e67ea9ae6c3aa0760800000000000000
-      internalID: 7424927010408556398
+      spriteID: 109581cba6c632800800000000000000
+      internalID: 586431582166341889
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Chef_Run 1_7
+      name: Chef_Run_7
       rect:
         serializedVersion: 2
         x: 1616
@@ -316,8 +316,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3e96bc9ae91363760800000000000000
-      internalID: 7437186392172227043
+      spriteID: 8fb27d45a754d0840800000000000000
+      internalID: 5191882337139764216
       vertices: []
       indices: 
       edges: []
@@ -336,14 +336,14 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Chef_Run 1_0: 372130921719280953
-      Chef_Run 1_1: 5110830380467968383
-      Chef_Run 1_2: 5769952321397613889
-      Chef_Run 1_3: 7807592693709983015
-      Chef_Run 1_4: 2097039677104244228
-      Chef_Run 1_5: 309327717528544956
-      Chef_Run 1_6: 7424927010408556398
-      Chef_Run 1_7: 7437186392172227043
+      Chef_Run_0: 3358553311517990196
+      Chef_Run_1: 8582693777465275684
+      Chef_Run_2: 1330202202420363124
+      Chef_Run_3: 7159532526769439018
+      Chef_Run_4: -265989830742360474
+      Chef_Run_5: 2939775374145265816
+      Chef_Run_6: 586431582166341889
+      Chef_Run_7: 5191882337139764216
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

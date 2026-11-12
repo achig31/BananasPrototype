@@ -3,29 +3,29 @@ guid: b817e1557f5f7b948a6ac15e012c858d
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1989906949743372843
-    second: IMG_3222_0
+      213: -7981774210041332823
+    second: Gorilla_Run_0
   - first:
-      213: -1499983408675339662
-    second: IMG_3222_1
+      213: 2075886339059473154
+    second: Gorilla_Run_1
   - first:
-      213: 8234649351898667906
-    second: IMG_3222_2
+      213: 5756126548607387133
+    second: Gorilla_Run_2
   - first:
-      213: -7201755821198805911
-    second: IMG_3222_3
+      213: 4839718321718087960
+    second: Gorilla_Run_3
   - first:
-      213: -4065430194349130736
-    second: IMG_3222_4
+      213: 100666212818511689
+    second: Gorilla_Run_4
   - first:
-      213: 5444851237478836850
-    second: IMG_3222_5
+      213: -2131699564381124276
+    second: Gorilla_Run_5
   - first:
-      213: 9061685575997385061
-    second: IMG_3222_6
+      213: 2123880596633937992
+    second: Gorilla_Run_6
   - first:
-      213: 7234870328679152926
-    second: IMG_3222_7
+      213: 3495181883947165176
+    second: Gorilla_Run_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -147,13 +147,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: IMG_3222_0
+      name: Gorilla_Run_0
       rect:
         serializedVersion: 2
         x: 18
-        y: 556
-        width: 449
-        height: 433
+        y: 527
+        width: 456
+        height: 462
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -162,41 +162,19 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5d517741c2e6264e0800000000000000
-      internalID: -1989906949743372843
+      spriteID: 9abbc1d25aa0b3190800000000000000
+      internalID: -7981774210041332823
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: IMG_3222_1
+      name: Gorilla_Run_1
       rect:
         serializedVersion: 2
-        x: 631
+        x: 619
         y: 524
-        width: 330
-        height: 430
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2724dec790dfe2be0800000000000000
-      internalID: -1499983408675339662
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: IMG_3222_2
-      rect:
-        serializedVersion: 2
-        x: 1194
-        y: 525
-        width: 286
+        width: 342
         height: 429
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -206,20 +184,42 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 28b12ddd4f9574270800000000000000
-      internalID: 8234649351898667906
+      spriteID: 20bd9b970a70fcc10800000000000000
+      internalID: 2075886339059473154
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: IMG_3222_3
+      name: Gorilla_Run_2
       rect:
         serializedVersion: 2
-        x: 1718
+        x: 1103
+        y: 525
+        width: 377
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df540f3499ed1ef40800000000000000
+      internalID: 5756126548607387133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gorilla_Run_3
+      rect:
+        serializedVersion: 2
+        x: 1653
         y: 526
-        width: 282
-        height: 473
+        width: 347
+        height: 475
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -228,20 +228,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 964f756bc393e0c90800000000000000
-      internalID: -7201755821198805911
+      spriteID: 811d4f2fb222a2340800000000000000
+      internalID: 4839718321718087960
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: IMG_3222_4
+      name: Gorilla_Run_4
       rect:
         serializedVersion: 2
-        x: 142
-        y: 34
-        width: 325
-        height: 441
+        x: 129
+        y: 15
+        width: 345
+        height: 461
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -250,42 +250,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 01c3cae17c0b497c0800000000000000
-      internalID: -4065430194349130736
+      spriteID: 9476eef1363a56100800000000000000
+      internalID: 100666212818511689
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: IMG_3222_5
+      name: Gorilla_Run_5
       rect:
         serializedVersion: 2
-        x: 674
-        y: 19
-        width: 287
-        height: 415
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 27aa5c83a5fff8b40800000000000000
-      internalID: 5444851237478836850
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: IMG_3222_6
-      rect:
-        serializedVersion: 2
-        x: 1150
+        x: 619
         y: 13
-        width: 330
-        height: 447
+        width: 342
+        height: 421
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -294,20 +272,42 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 569ea9f350391cd70800000000000000
-      internalID: 9061685575997385061
+      spriteID: c4945395a8eaa62e0800000000000000
+      internalID: -2131699564381124276
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: IMG_3222_7
+      name: Gorilla_Run_6
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 13
+        width: 377
+        height: 446
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848e5bb562a897d10800000000000000
+      internalID: 2123880596633937992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gorilla_Run_7
       rect:
         serializedVersion: 2
         x: 1562
         y: 15
         width: 438
-        height: 485
+        height: 484
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -316,8 +316,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e1d3fe06b3c676460800000000000000
-      internalID: 7234870328679152926
+      spriteID: 8f52d0ab761618030800000000000000
+      internalID: 3495181883947165176
       vertices: []
       indices: 
       edges: []
@@ -336,14 +336,14 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      IMG_3222_0: -1989906949743372843
-      IMG_3222_1: -1499983408675339662
-      IMG_3222_2: 8234649351898667906
-      IMG_3222_3: -7201755821198805911
-      IMG_3222_4: -4065430194349130736
-      IMG_3222_5: 5444851237478836850
-      IMG_3222_6: 9061685575997385061
-      IMG_3222_7: 7234870328679152926
+      Gorilla_Run_0: -7981774210041332823
+      Gorilla_Run_1: 2075886339059473154
+      Gorilla_Run_2: 5756126548607387133
+      Gorilla_Run_3: 4839718321718087960
+      Gorilla_Run_4: 100666212818511689
+      Gorilla_Run_5: -2131699564381124276
+      Gorilla_Run_6: 2123880596633937992
+      Gorilla_Run_7: 3495181883947165176
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

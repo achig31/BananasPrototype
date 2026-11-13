@@ -15,10 +15,12 @@ public class ScoreScreenManager : MonoBehaviour
 
         public Sprite sprite;
         public bool rotate;
+        [TextArea] public string description;
     }
 
     [SerializeField] private TMP_Text rankText;
     [SerializeField] private TMP_Text scoreText;
+    [SerializeField] private TMP_Text descriptionText;
 
     [Header("Rank art")]
     [SerializeField] private List<RectTransform> rankArtSpots = new List<RectTransform>();
@@ -53,6 +55,11 @@ public class ScoreScreenManager : MonoBehaviour
         scoreText.text = score.ToString();
 
         ShowRankArt(rank);
+
+        if (descriptionText != null)
+        {
+            descriptionText.text = current != null ? current.description : "";
+        }
     }
 
     private void ShowRankArt(BananaType rank)

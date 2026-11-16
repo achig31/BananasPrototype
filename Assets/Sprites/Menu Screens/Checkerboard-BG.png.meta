@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 1d47dc78ad740d4439c7a7c379a54927
+guid: ab253d34d25c8e842afc65b44c5e8426
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -19314004337531388
-    second: Cutscene_0
+      213: 7058496994978735182
+    second: Checkerboard-BG_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -126,7 +126,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Cutscene_0
+      name: Checkerboard-BG_0
       rect:
         serializedVersion: 2
         x: 0
@@ -141,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4066540f3026bbff0800000000000000
-      internalID: -19314004337531388
+      spriteID: e44aed19e91d4f160800000000000000
+      internalID: 7058496994978735182
       vertices: []
       indices: 
       edges: []
@@ -161,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Cutscene_0: -19314004337531388
+      Checkerboard-BG_0: 7058496994978735182
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

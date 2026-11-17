@@ -1,8 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-// Put this on any Button to play a sound when it's clicked
-// The sound plays from one object that survives scene changes,
+// Put this on any Button to play a sound when it's clicked. The sound plays from one object that survives scene changes,
 [RequireComponent(typeof(Button))]
 public class PlayClickSound : MonoBehaviour
 {

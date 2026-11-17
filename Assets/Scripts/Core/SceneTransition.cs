@@ -2,6 +2,7 @@ using System;
 using System.Threading;
 using System.Threading.Tasks;
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
@@ -17,11 +18,14 @@ public class SceneTransition : MonoBehaviour
     [SerializeField] private float delaySeconds = 5f;
     [SerializeField] private Button button;
 
+    [SerializeField] private Key[] keys;
+
     [Tooltip("Leave empty to load the next scene in Build Settings.")]
     [SerializeField] private string nextSceneName;
 
     private CancellationTokenSource cts;
     private bool isTransitioning;
+    private bool buttonUsableLastFrame;
 
     private void Awake()
     {
@@ -48,6 +52,32 @@ public class SceneTransition : MonoBehaviour
     {
         if (mode == Mode.Timed)
             _ = TransitionAsync(delaySeconds);
+    }
+
+    private void Update()
+    {
+        if (mode != Mode.Button || button == null || keys == null || keys.Length == 0) return;
+        // Only accept a key press if the button was already showing last frame.
+        // Otherwise the same press that revealed this button (e.g. the tutorial's
+        // Next button turning on Page2, using the same key) would also click it.
+        bool usable = button.interactable && button.gameObject.activeInHierarchy;
+        bool usableLastFrame = buttonUsableLastFrame;
+        buttonUsableLastFrame = usable;
+        if (!usable || !usableLastFrame) return;
+
+        Keyboard keyboard = Keyboard.current;
+        if (keyboard == null) return;
+
+        foreach (Key key in keys)
+        {
+            if (key != Key.None && keyboard[key].wasPressedThisFrame)
+            {
+                // Invoke the button's click so everything listening to it
+                // (this transition, click sound, etc.) runs as if it was clicked.
+                button.onClick.Invoke();
+                return;
+            }
+        }
     }
 
     private void OnDestroy()

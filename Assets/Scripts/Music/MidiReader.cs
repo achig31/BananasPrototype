@@ -35,7 +35,7 @@ public static class MidiReader
                 tick += ReadVarLen(d, ref p);
                 int b = d[p];
 
-                if (b == 0xFF)   // meta event
+                if (b == 0xFF)
                 {
                     p++;
                     int type = d[p++];

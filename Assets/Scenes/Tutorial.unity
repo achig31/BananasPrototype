@@ -242,6 +242,7 @@ MonoBehaviour:
   mode: 1
   delaySeconds: 5
   button: {fileID: 1087424970}
+  keys: 3e000000
   nextSceneName: GameScene
 --- !u!4 &153609734
 Transform:
@@ -2106,6 +2107,7 @@ GameObject:
   - component: {fileID: 2145011236}
   - component: {fileID: 2145011235}
   - component: {fileID: 2145011238}
+  - component: {fileID: 2145011239}
   m_Layer: 5
   m_Name: NextButton
   m_TagString: Untagged
@@ -2253,6 +2255,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayClickSound
   clip: {fileID: 8300000, guid: aa71136a53b721b4a980b614d9785662, type: 3}
   volume: 1
+--- !u!114 &2145011239
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2145011233}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 750093301ce9ccf4a80ba59542b7bcea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonKey
+  keys: 3e000000
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

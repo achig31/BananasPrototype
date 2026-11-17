@@ -2,8 +2,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.Video;
 
-// Plays a (transparent) video inside a UI RawImage so it can be layered between other UI elements.
-// Put this on a RawImage, assign the clip, done — no Render Texture asset needed.
+
 [RequireComponent(typeof(RawImage))]
 [RequireComponent(typeof(VideoPlayer))]
 public class UIVideo : MonoBehaviour

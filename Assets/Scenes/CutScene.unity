@@ -391,6 +391,7 @@ MonoBehaviour:
   mode: 1
   delaySeconds: 0
   button: {fileID: 1940852037}
+  keys: 3e000000
   nextSceneName: Tutorial
 --- !u!4 &643703043
 Transform:

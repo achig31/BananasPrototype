@@ -17,7 +17,10 @@ public class SceneTransitionEditor : Editor
             EditorGUILayout.PropertyField(serializedObject.FindProperty("delaySeconds"));
 
         if (current == SceneTransition.Mode.Button)
+        {
             EditorGUILayout.PropertyField(serializedObject.FindProperty("button"));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("keys"), true);
+        }
 
         if (current == SceneTransition.Mode.Manual)
             EditorGUILayout.HelpBox("Waits until another script calls GoToNextScene() (e.g. GameOverController).", MessageType.Info);

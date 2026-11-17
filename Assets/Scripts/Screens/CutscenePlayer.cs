@@ -1,8 +1,7 @@
 using System.Collections;
 using UnityEngine;
 
-/// Plays a list of images one after another, each for its own duration,
-/// then moves to the next scene via SceneTransition (set it to Manual mode).
+// Plays a list of images one after another, each for its own duration,
 public class CutscenePlayer : MonoBehaviour
 {
     [System.Serializable]

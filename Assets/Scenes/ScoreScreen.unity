@@ -1761,6 +1761,7 @@ MonoBehaviour:
   mode: 1
   delaySeconds: 5
   button: {fileID: 1121912015}
+  keys: 3d000000
   nextSceneName: Tutorial
 --- !u!4 &1918375168
 Transform:
@@ -1792,6 +1793,7 @@ MonoBehaviour:
   mode: 1
   delaySeconds: 5
   button: {fileID: 149544661}
+  keys: 3e000000
   nextSceneName: TitleScreen
 --- !u!1 &2074127670
 GameObject:

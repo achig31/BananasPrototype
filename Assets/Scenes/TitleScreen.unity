@@ -587,6 +587,7 @@ MonoBehaviour:
   mode: 1
   delaySeconds: 5
   button: {fileID: 678745012}
+  keys: 3e000000
   nextSceneName: CutScene
 --- !u!4 &926785993
 Transform:

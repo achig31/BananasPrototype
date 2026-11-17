@@ -875,7 +875,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6c4045c2727170b47a218285ff46427e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Conductor
-  chart: {fileID: 11400000, guid: 9b99f2da849326c4280def93383a63a1, type: 2}
+  chart: {fileID: 11400000, guid: 49a0360d10a23624897e59d1e6be43fc, type: 2}
   startDelay: 2
   endPadding: 2
 --- !u!82 &578747571

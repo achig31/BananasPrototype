@@ -1761,7 +1761,7 @@ MonoBehaviour:
   mode: 1
   delaySeconds: 5
   button: {fileID: 1121912015}
-  nextSceneName: Cutscene
+  nextSceneName: Tutorial
 --- !u!4 &1918375168
 Transform:
   m_ObjectHideFlags: 0

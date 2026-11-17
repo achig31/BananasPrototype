@@ -1,0 +1,187 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02b071cbb4ec24c42b3d765d2e0aea21, type: 3}
+  m_Name: FinalSongChart
+  m_EditorClassIdentifier: Assembly-CSharp::SongChart
+  song: {fileID: 8300000, guid: f6b818e0f855b74458f1458599530083, type: 3}
+  notes:
+  - time: 0
+    lane: 2
+  - time: 0.25
+    lane: 2
+  - time: 0.5
+    lane: 3
+  - time: 2
+    lane: 2
+  - time: 2.5
+    lane: 1
+  - time: 4
+    lane: 2
+  - time: 4.25
+    lane: 3
+  - time: 4.5
+    lane: 3
+  - time: 6
+    lane: 3
+  - time: 6.5
+    lane: 0
+  - time: 8
+    lane: 3
+  - time: 8.25
+    lane: 0
+  - time: 8.5
+    lane: 0
+  - time: 10
+    lane: 1
+  - time: 10.5
+    lane: 2
+  - time: 12
+    lane: 2
+  - time: 12.25
+    lane: 0
+  - time: 12.5
+    lane: 1
+  - time: 14
+    lane: 2
+  - time: 14.5
+    lane: 0
+  - time: 16
+    lane: 1
+  - time: 16.125
+    lane: 1
+  - time: 16.5
+    lane: 3
+  - time: 16.625
+    lane: 0
+  - time: 17
+    lane: 2
+  - time: 17.25
+    lane: 1
+  - time: 17.375
+    lane: 1
+  - time: 17.75
+    lane: 0
+  - time: 17.875
+    lane: 3
+  - time: 18
+    lane: 3
+  - time: 18.125
+    lane: 3
+  - time: 18.5
+    lane: 2
+  - time: 18.625
+    lane: 2
+  - time: 19
+    lane: 0
+  - time: 19.25
+    lane: 1
+  - time: 19.375
+    lane: 1
+  - time: 19.75
+    lane: 1
+  - time: 19.875
+    lane: 1
+  - time: 20
+    lane: 1
+  - time: 20.125
+    lane: 2
+  - time: 20.5
+    lane: 0
+  - time: 20.625
+    lane: 3
+  - time: 21
+    lane: 0
+  - time: 21.25
+    lane: 1
+  - time: 21.375
+    lane: 0
+  - time: 21.75
+    lane: 2
+  - time: 21.875
+    lane: 1
+  - time: 22
+    lane: 1
+  - time: 22.125
+    lane: 1
+  - time: 22.5
+    lane: 0
+  - time: 22.625
+    lane: 3
+  - time: 23
+    lane: 2
+  - time: 23.25
+    lane: 1
+  - time: 23.375
+    lane: 2
+  - time: 23.75
+    lane: 1
+  - time: 24.5
+    lane: 0
+  - time: 25
+    lane: 1
+  - time: 25.5
+    lane: 3
+  - time: 25.75
+    lane: 1
+  - time: 25.875
+    lane: 0
+  - time: 26
+    lane: 0
+  - time: 26.125
+    lane: 1
+  - time: 26.25
+    lane: 0
+  - time: 26.5
+    lane: 0
+  - time: 28
+    lane: 2
+  - time: 28.5
+    lane: 0
+  - time: 30
+    lane: 3
+  - time: 30.125
+    lane: 0
+  - time: 30.25
+    lane: 1
+  - time: 30.5
+    lane: 1
+  - time: 32
+    lane: 3
+  - time: 32.5
+    lane: 0
+  - time: 34
+    lane: 0
+  - time: 34.125
+    lane: 3
+  - time: 34.25
+    lane: 1
+  - time: 34.5
+    lane: 3
+  - time: 36
+    lane: 3
+  - time: 36.5
+    lane: 0
+  - time: 38
+    lane: 0
+  - time: 38.125
+    lane: 2
+  - time: 38.25
+    lane: 0
+  - time: 38.5
+    lane: 0
+  - time: 40
+    lane: 1
+  - time: 40.5
+    lane: 1
+  - time: 44
+    lane: 0
+  midiFile: {fileID: 4900000, guid: eeabdbd59a783ac469f4704aac542a4e, type: 3}

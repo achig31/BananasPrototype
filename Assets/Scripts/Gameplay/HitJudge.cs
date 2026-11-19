@@ -9,6 +9,11 @@ public class HitJudge : MonoBehaviour
     [SerializeField] private float perfectWindow = 0.05f;
     [SerializeField] private float hitWindow = 0.15f;
 
+    [SerializeField] private AudioClip perfectClip;
+    [SerializeField, Range(0f, 1f)] private float perfectVolume = 1f;
+
+    private AudioSource sfxSource;
+
     public event Action<string, int> Judged;
     public event Action<int> ScoreChanged;
 
@@ -23,6 +28,12 @@ public class HitJudge : MonoBehaviour
     // Convenience values derived from the tallies and the chart
     public int HitCount => PerfectCount + EarlyCount + LateCount;
     public int TotalNotes => conductor.Chart.notes.Count;
+
+    private void Awake()
+    {
+        sfxSource = gameObject.AddComponent<AudioSource>();
+        sfxSource.playOnAwake = false;
+    }
 
     private void OnEnable()
     {
@@ -54,6 +65,7 @@ public class HitJudge : MonoBehaviour
             PerfectCount++;  
             AddScore(100);
             Judged?.Invoke("PERFECT!", target.Lane);
+            if (perfectClip != null) sfxSource.PlayOneShot(perfectClip, perfectVolume);
         }
         else if (difference < 0f)
         {

@@ -1,10 +1,19 @@
 fileFormatVersion: 2
-guid: ecf9587112cf24eecb2740f0f3bf76c0
+guid: b56985298e3b41f48b052dce8ae5e739
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2987923354969018769
-    second: Banana_Yellow_Placeholder_0
+      213: -7458664757550944225
+    second: RButton_0
+  - first:
+      213: -8096382139965130608
+    second: RButton_1
+  - first:
+      213: -6383555792391996775
+    second: RButton_2
+  - first:
+      213: -7859380399549577567
+    second: RButton_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,7 +55,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -75,7 +84,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 2
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -85,6 +94,19 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
     buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
@@ -113,13 +135,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Banana_Yellow_Placeholder_0
+      name: RButton_0
       rect:
         serializedVersion: 2
-        x: 504
-        y: 292
-        width: 862
-        height: 522
+        x: 101
+        y: 187
+        width: 87
+        height: 87
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +150,74 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 191950de57c377920800000000000000
-      internalID: 2987923354969018769
+      spriteID: f107373bbef7d7890800000000000000
+      internalID: -7458664757550944225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RButton_1
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 260
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 098bf85175fd3af80800000000000000
+      internalID: -8096382139965130608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RButton_2
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 186
+        width: 87
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a769e04dd0967a0800000000000000
+      internalID: -6383555792391996775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RButton_3
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 118
+        width: 87
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a60e2ada2fdde290800000000000000
+      internalID: -7859380399549577567
       vertices: []
       indices: 
       edges: []
@@ -138,7 +226,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -148,7 +236,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Banana_Yellow_Placeholder_0: 2987923354969018769
+      RButton_0: -7458664757550944225
+      RButton_1: -8096382139965130608
+      RButton_2: -6383555792391996775
+      RButton_3: -7859380399549577567
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

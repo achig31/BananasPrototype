@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 55963908f76784b049c8c2985b4aee57
+guid: a020c94e9607046548dc8e186ec5d08e
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 889740889697039372
-    second: Banana_Red_Placeholder_0
+      213: 6592708729672242803
+    second: Banana_Green_Placeholder_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -109,11 +109,24 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Banana_Red_Placeholder_0
+      name: Banana_Green_Placeholder_0
       rect:
         serializedVersion: 2
         x: 504
@@ -128,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c04388800aef85c00800000000000000
-      internalID: 889740889697039372
+      spriteID: 3761bb3f8a10e7b50800000000000000
+      internalID: 6592708729672242803
       vertices: []
       indices: 
       edges: []
@@ -148,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Banana_Red_Placeholder_0: 889740889697039372
+      Banana_Green_Placeholder_0: 6592708729672242803
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
